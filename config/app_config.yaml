@@ -1,0 +1,13 @@
+project_name: ai-data-observability-platform-aws-v2
+default_bucket_prefixes:
+  - raw
+  - bronze
+  - silver
+  - gold
+  - metrics
+  - quarantine
+  - athena-results
+metrics_paths:
+  data_quality_metrics: metrics/data_quality_metrics/
+  anomaly_events: metrics/anomaly_events/
+  incident_reports: metrics/incident_reports/

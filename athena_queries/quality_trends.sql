@@ -1,0 +1,1 @@
+SELECT dataset_name, metric_name, metric_value, status, recorded_at FROM ai_observability.data_quality_metrics WHERE metric_name IN ('row_count','freshness_delay_minutes','invalid_value_pct') ORDER BY recorded_at DESC;

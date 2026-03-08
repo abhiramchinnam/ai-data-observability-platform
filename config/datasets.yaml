@@ -1,0 +1,17 @@
+datasets:
+  - name: orders
+    primary_key: order_id
+    critical_columns: [order_id, customer_id, product_id, amount, status, order_time]
+    null_sensitive_columns: [order_id, customer_id, amount, status]
+  - name: payments
+    primary_key: payment_id
+    critical_columns: [payment_id, order_id, payment_method, payment_status, amount, payment_time]
+    null_sensitive_columns: [payment_id, order_id, payment_status, amount]
+  - name: inventory
+    primary_key: inventory_event_id
+    critical_columns: [inventory_event_id, product_id, warehouse_id, stock_level, updated_at]
+    null_sensitive_columns: [inventory_event_id, product_id, stock_level]
+  - name: users
+    primary_key: user_id
+    critical_columns: [user_id, signup_date, country, device_type]
+    null_sensitive_columns: [user_id, signup_date, country]

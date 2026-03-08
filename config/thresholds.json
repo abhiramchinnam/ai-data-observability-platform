@@ -1,0 +1,8 @@
+{
+  "row_count_drop_pct": 0.4,
+  "row_count_spike_pct": 0.6,
+  "null_pct_threshold": 0.1,
+  "duplicate_pct_threshold": 0.02,
+  "freshness_delay_minutes": 30,
+  "invalid_value_pct_threshold": 0.01
+}
